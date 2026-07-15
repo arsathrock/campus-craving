@@ -1,0 +1,6 @@
+{
+  "name": "Campus Cravings",
+  "description": "A premium, startup-grade mobile-first food app for college canteens featuring smart menus, budget matching, and community availability reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

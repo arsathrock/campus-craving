@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Luckiest+Guy&family=Lilita+One&display=swap');
+@import "tailwindcss";
+
+@layer theme {
+  :root {
+    --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    --font-display: "Luckiest Guy", cursive;
+    --font-comic: "Lilita One", sans-serif;
+  }
+}
+
+/* Custom scrollbar and glassmorphism styling for premium feels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 100px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(30, 30, 30, 0.75);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  /* Hunter style: Vibrant radial gradient background */
+  .hunter-bg {
+    background: radial-gradient(circle, #ff3b30 0%, #cc1111 60%, #660000 100%);
+  }
+
+  /* Hunter style text: Yellow 3D comic text with RED outline first, then WHITE sticker outline, and dark drop shadow */
+  .hunter-text {
+    font-family: "Luckiest Guy", "Outfit", cursive;
+    color: #ffcc00;
+    text-shadow: 
+      /* Inner bold RED outline */
+      -2px -2px 0 #cc1111,  
+       2px -2px 0 #cc1111,
+      -2px  2px 0 #cc1111,
+       2px  2px 0 #cc1111,
+      -2px  0px 0 #cc1111,
+       2px  0px 0 #cc1111,
+       0px -2px 0 #cc1111,
+       0px  2px 0 #cc1111,
+      /* Outer thick WHITE sticker contour */
+      -4px -4px 0 #ffffff,
+       4px -4px 0 #ffffff,
+      -4px  4px 0 #ffffff,
+       4px  4px 0 #ffffff,
+      -4px  0px 0 #ffffff,
+       4px  0px 0 #ffffff,
+       0px -4px 0 #ffffff,
+       0px  4px 0 #ffffff,
+      /* Dynamic depth shadow */
+       0px  8px 12px rgba(0, 0, 0, 0.6);
+  }
+
+  /* Red version of Hunter text with DARK outline first, then WHITE sticker outline */
+  .hunter-text-red {
+    font-family: "Luckiest Guy", "Outfit", cursive;
+    color: #ff3b30;
+    text-shadow: 
+      /* Inner dark crimson outline */
+      -2px -2px 0 #330000,  
+       2px -2px 0 #330000,
+      -2px  2px 0 #330000,
+       2px  2px 0 #330000,
+      -2px  0px 0 #330000,
+       2px  0px 0 #330000,
+       0px -2px 0 #330000,
+       0px  2px 0 #330000,
+      /* Outer thick WHITE sticker contour */
+      -4px -4px 0 #ffffff,
+       4px -4px 0 #ffffff,
+      -4px  4px 0 #ffffff,
+       4px  4px 0 #ffffff,
+      -4px  0px 0 #ffffff,
+       4px  0px 0 #ffffff,
+       0px -4px 0 #ffffff,
+       0px  4px 0 #ffffff,
+      /* Dynamic depth shadow */
+       0px  8px 12px rgba(0, 0, 0, 0.6);
+  }
+
+  /* White sticker style text */
+  .hunter-text-white {
+    font-family: "Luckiest Guy", "Outfit", cursive;
+    color: #ffffff;
+    text-shadow: 
+      -2px -2px 0 #cc1111,  
+       2px -2px 0 #cc1111,
+      -2px  2px 0 #cc1111,
+       2px  2px 0 #cc1111,
+       0px  4px 6px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Premium Light Mode Overrides */
+.light-mode {
+  background-color: #f5f5f7 !important;
+  color: #121212 !important;
+}
+
+/* Base phone chassis */
+#phone-chassis.light-mode {
+  background-color: #f5f5f7 !important;
+  border-color: #eaeaea !important;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Header inside light mode */
+.light-mode #app-header {
+  background-color: #ffffff !important;
+  border-bottom-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* Main scroll container background */
+.light-mode #app-main-content {
+  background-color: #f5f5f7 !important;
+}
+
+/* Specific buttons in header */
+.light-mode #btn-theme-toggle,
+.light-mode #app-header button {
+  background-color: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.12) !important;
+  color: #121212 !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04) !important;
+}
+.light-mode #btn-theme-toggle:hover,
+.light-mode #app-header button:hover {
+  background-color: #fafafc !important;
+}
+
+/* Search and Input boxes */
+.light-mode input {
+  background-color: #ffffff !important;
+  color: #121212 !important;
+  border-color: rgba(0, 0, 0, 0.12) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03) !important;
+}
+.light-mode input::placeholder {
+  color: rgba(18, 18, 18, 0.45) !important;
+}
+.light-mode input + svg,
+.light-mode .absolute svg {
+  color: rgba(18, 18, 18, 0.5) !important;
+}
+
+/* Text class color fixes */
+.light-mode .text-white {
+  color: #000000 !important; /* Elegant dark black */
+}
+.light-mode .text-white\/40 {
+  color: #3b5c9b !important; /* High-visibility slate blue */
+}
+.light-mode .text-white\/50 {
+  color: #2b4985 !important; /* High-visibility medium-dark blue */
+}
+.light-mode .text-white\/60 {
+  color: #1e3a8a !important; /* Deep navy dark blue */
+}
+.light-mode .text-white\/80 {
+  color: #172554 !important; /* Extra deep dark blue */
+}
+
+/* Cards (MenuCard container is .bg-[#1E1E1E]) */
+.light-mode .bg-\[\#1E1E1E\] {
+  background-color: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04) !important;
+}
+.light-mode .hover\:border-white\/10:hover {
+  border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Embedded interactive elements in cards */
+.light-mode .bg-\[\#1A1A1A\] {
+  background-color: #f1f2f5 !important;
+  border-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-mode .border-white\/5 {
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Bottom Tab Navigation Bar */
+.light-mode #app-bottom-nav {
+  background-color: rgba(255, 255, 255, 0.95) !important;
+  border-top-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.04) !important;
+}
+.light-mode #app-bottom-nav button:not(.text-amber-500) {
+  color: rgba(18, 18, 18, 0.5) !important;
+}
+.light-mode #app-bottom-nav button:not(.text-amber-500):hover {
+  color: rgba(18, 18, 18, 0.8) !important;
+}
+
+/* Custom categories overrides (keep their deep card styling clean) */
+.light-mode .relative.h-28 .text-white {
+  color: #ffffff !important;
+}
+
+/* Pocket Matcher container top card */
+.light-mode #app-main-content .bg-\[\#121212\].border-2 {
+  background: linear-gradient(to bottom, #ffffff, #fafafc) !important;
+  border-color: rgba(245, 158, 11, 0.25) !important;
+  color: #121212 !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Roulette section card styling */
+.light-mode #spin-wheel-section {
+  background: linear-gradient(to bottom, #ffffff, #fafafc) !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.05) !important;
+}
+.light-mode #spin-wheel-section p.text-white\/60 {
+  color: rgba(18, 18, 18, 0.6) !important;
+}
+
+/* Modals & Slide-up Basket Drawers */
+.light-mode #cart-overlay-background {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+.light-mode .absolute.bottom-0.bg-\[\#121212\] {
+  background-color: #ffffff !important;
+  border-top-color: rgba(0, 0, 0, 0.08) !important;
+}
+.light-mode .absolute.bottom-0.bg-\[\#121212\] .border-b {
+  border-bottom-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Checkout Modal Receipt overrides */
+.light-mode #checkout-modal-overlay {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] {
+  background-color: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15) !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#0A0A0A\] {
+  background-color: #f5f5f7 !important;
+  border-bottom-color: rgba(0, 0, 0, 0.08) !important;
+  color: #000000 !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#0A0A0A\] span,
+.light-mode #checkout-modal-overlay .bg-\[\#0A0A0A\] button {
+  color: #000000 !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#1E1E1E\] {
+  background-color: #fafafc !important;
+  border-color: rgba(0, 0, 0, 0.06) !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] .text-white {
+  color: #000000 !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] .text-white\/40 {
+  color: #3b5c9b !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] .text-white\/60 {
+  color: #1e3a8a !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] .border-t {
+  border-top-color: rgba(0, 0, 0, 0.08) !important;
+}
+.light-mode #checkout-modal-overlay .bg-\[\#121212\] .bg-\[\#121212\] {
+  background-color: #ffffff !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* Filter components extra */
+.light-mode .bg-\[\#1E1E1E\].text-white\/80 {
+  background-color: #ffffff !important;
+  color: #121212 !important;
+  border-color: rgba(0, 0, 0, 0.12) !important;
+}
+.light-mode .bg-\[\#1E1E1E\].text-white\/80:hover {
+  background-color: #fafafc !important;
+}
+
+
+
