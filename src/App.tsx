@@ -525,7 +525,7 @@ const handleVote = async (
                   {/* Aesthetic food layout decoration background element */}
                   <div className="absolute ">
                     <img
-                      src="src\assets\images\Spicy-Food-Items-PNG-Image.png"
+                      src="\qrcodes\Spicy-Food-Items-PNG-Image.png"
                       className="w-full h-full object-cover rounded-2xl scale-110 "
                       referrerPolicy="no-referrer"
                     />
@@ -548,7 +548,7 @@ const handleVote = async (
                     >
                       {/* Background Image */}
                       <img
-                        src="src\assets\images\pexels-chutney-indian-584962565-17050759.jpg"
+                        src="\qrcodes\pexels-chutney-indian-584962565-17050759.jpg"
                         alt="Snacks Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
@@ -574,7 +574,7 @@ const handleVote = async (
                     >
                       {/* Background Image */}
                       <img
-                        src="src\assets\images\Spicy-Food-Items-PNG-Image.png"
+                        src="\qrcodes\Spicy-Food-Items-PNG-Image.png"
                         alt="Fast Food Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
@@ -600,7 +600,7 @@ const handleVote = async (
                     >
                       {/* Background Image */}
                       <img
-                        src="src\assets\images\l-intro-1681303146.jpg"
+                        src="\qrcodes\l-intro-1681303146.jpg"
                         alt="Juices Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
@@ -626,7 +626,7 @@ const handleVote = async (
                     >
                       {/* Background Image */}
                       <img
-                        src="src\assets\images\depositphotos_6794011-stock-photo-stationery-isolated-on-white.jpg"
+                        src="\qrcodes\depositphotos_6794011-stock-photo-stationery-isolated-on-white.jpg"
                         alt="Stationery Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
