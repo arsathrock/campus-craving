@@ -438,7 +438,7 @@ const handleVote = async (
                   </div>
                 ) : (
                   <div className="ml-3 flex flex-col">
-                    <h2 className="text-3xl font-black text-white tracking-tight">Bakery MENU</h2>
+                    <h2 className="text-3xl font-black text-white tracking-tight">OUR BAKERY MENU</h2>
                   </div>
                 )}
               </div>
@@ -525,7 +525,7 @@ const handleVote = async (
                   {/* Aesthetic food layout decoration background element */}
                   <div className="absolute ">
                     <img
-                      src="\qrcodes\Spicy-Food-Items-PNG-Image.png"
+                      src="\qrcodes\BAKERY.png"
                       className="w-full h-full object-cover rounded-2xl scale-110 "
                       referrerPolicy="no-referrer"
                     />
@@ -588,7 +588,7 @@ const handleVote = async (
                           <Flame className="w-3.5 h-3.5" />
                         </div>
                         <div>
-                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Breads</h4>
+                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Breads & Biscuits</h4>
                         </div>
                       </div>
                     </button>
@@ -626,7 +626,7 @@ const handleVote = async (
                     >
                       {/* Background Image */}
                       <img
-                        src="\qrcodes\scale.webp"
+                        src="\qrcodes\books.jpg"
                         alt="Supplies Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
@@ -659,7 +659,7 @@ const handleVote = async (
                     <TrendingUp className="w-4 h-4 text-[#ffcc00] animate-bounce" />
                     <h3 className="text-xs font-black text-amber-400 uppercase tracking-widest font-sans flex items-center gap-1.5">
                       <span className="w-1.5 h-3.5 bg-red-600 rounded-full inline-block" />
-                      <span>Today's Student Spotlight</span>
+                      <span>Today's Bakery Spotlight</span>
                     </h3>
                   </div>
                   <div className="space-y-3">

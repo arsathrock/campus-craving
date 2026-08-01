@@ -97,7 +97,7 @@ const refreshWheelItems = () => {
       <div className="text-center mb-5 relative z-10">
         <h1 className="text-xl font-display uppercase tracking-wider text-amber-400 flex items-center justify-center gap-2">
           <RotateCw className="w-5 h-5 text-amber-400 animate-spin" style={{ animationDuration: '6s' }} />
-          <span className="hunter-text text-lg text-[25px]">Craving Roulette</span>
+          <span className="hunter-text text-lg text-[25px]">{items && items.length ? 'Bakery MENU' : 'Craving Roulette'}</span>
         </h1>
   
       </div>
