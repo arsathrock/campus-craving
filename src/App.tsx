@@ -438,7 +438,7 @@ const handleVote = async (
                   </div>
                 ) : (
                   <div className="ml-3 flex flex-col">
-                    <h2 className="text-3xl font-black text-white tracking-tight">Canteen Dashboard</h2>
+                    <h2 className="text-3xl font-black text-white tracking-tight">Bakery MENU</h2>
                   </div>
                 )}
               </div>
