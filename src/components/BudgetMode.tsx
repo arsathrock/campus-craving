@@ -12,7 +12,7 @@ interface BudgetModeProps {
 interface Combo {
   id: string;
   name: string;
-  tag: 'Snack Feast' | 'Meal & Sip' | 'Study Companion' | 'Exam Hero';
+  tag: 'Snack Feast' | 'Meal & Sip' | 'Study Companion' | 'Exam Hero' | 'Pastry Pair';
   items: MenuItem[];
   totalPrice: number;
 }
@@ -42,9 +42,9 @@ export default function BudgetMode({ items, onAddToCart, viewMode = 'website' }:
     
     const combosList: Combo[] = [];
 
-    // Category 1: Meal & Sip (1 food + 1 drink)
-    const drinks = foodItems.filter(item => item.category === 'Juices');
-    const mains = foodItems.filter(item => item.category === 'Fast Food' || item.category === 'Snacks');
+    // Category 1: Meal & Sip (1 baked savory + 1 drink)
+    const drinks = foodItems.filter(item => item.category === 'Beverages');
+    const mains = foodItems.filter(item => item.category === 'Breads' || item.category === 'Pastries');
 
     mains.forEach(main => {
       drinks.forEach(drink => {
@@ -61,17 +61,17 @@ export default function BudgetMode({ items, onAddToCart, viewMode = 'website' }:
       });
     });
 
-    // Category 3: Snack Feast (2 snacks)
-    const snacks = foodItems.filter(item => item.category === 'Snacks');
-    for (let i = 0; i < snacks.length; i++) {
-      for (let j = i + 1; j < snacks.length; j++) {
-        const cost = snacks[i].price + snacks[j].price;
+    // Category 3: Pastry Pair (2 pastries)
+    const pastries = foodItems.filter(item => item.category === 'Pastries');
+    for (let i = 0; i < pastries.length; i++) {
+      for (let j = i + 1; j < pastries.length; j++) {
+        const cost = pastries[i].price + pastries[j].price;
         if (cost <= budgetValue && cost > budgetValue - 15) {
           combosList.push({
-            id: `combo-sf-${snacks[i].id}-${snacks[j].id}`,
-            name: `Snack Pack: ${snacks[i].name.split(' ').pop()} & ${snacks[j].name.split(' ').pop()}`,
-            tag: 'Snack Feast',
-            items: [snacks[i], snacks[j]],
+            id: `combo-pp-${pastries[i].id}-${pastries[j].id}`,
+            name: `Pastry Pack: ${pastries[i].name.split(' ').pop()} & ${pastries[j].name.split(' ').pop()}`,
+            tag: 'Pastry Pair',
+            items: [pastries[i], pastries[j]],
             totalPrice: cost
           });
         }

@@ -15,40 +15,40 @@ type OrderStatus = 'received' | 'preparing' | 'ready';
 
 const getCategoryDetails = (cat: string) => {
   switch (cat) {
-    case 'Snacks':
+    case 'Pastries':
       return {
-        label: 'Snacks QR',
-        sub: 'Samosas & Puffs Counter',
+        label: 'Pastries QR',
+        sub: 'Fresh Bakes Counter',
         color: 'text-amber-400',
         borderColor: 'border-amber-500/20',
         glowColor: 'shadow-[0_0_15px_rgba(245,158,11,0.15)]',
         bg: 'bg-amber-500/5',
         iconColor: 'text-amber-400',
       };
-    case 'Fast Food':
+    case 'Breads':
       return {
-        label: 'Fast Food QR',
-        sub: 'Burger & Momo Counter',
+        label: 'Breads QR',
+        sub: 'Artisan Bread Bar',
         color: 'text-orange-400',
         borderColor: 'border-orange-500/20',
         glowColor: 'shadow-[0_0_15px_rgba(234,88,12,0.15)]',
         bg: 'bg-orange-500/5',
         iconColor: 'text-orange-400',
       };
-    case 'Juices':
+    case 'Beverages':
       return {
-        label: 'Fruit Juice QR',
-        sub: 'Beverages & Shakes Bar',
+        label: 'Beverages QR',
+        sub: 'Drinks & Shakes Bar',
         color: 'text-rose-400',
         borderColor: 'border-rose-500/20',
         glowColor: 'shadow-[0_0_15px_rgba(244,63,94,0.15)]',
         bg: 'bg-rose-500/5',
         iconColor: 'text-rose-400',
       };
-    case 'Stationery':
+    case 'Supplies':
       return {
-        label: 'Stationery QR',
-        sub: 'Stationery Counter',
+        label: 'Supplies QR',
+        sub: 'Bakery Supplies',
         color: 'text-sky-400',
         borderColor: 'border-sky-500/20',
         glowColor: 'shadow-[0_0_15px_rgba(14,165,233,0.15)]',
@@ -69,13 +69,13 @@ const getCategoryDetails = (cat: string) => {
 
 const getCategoryIcon = (category: string) => {
   switch (category) {
-    case 'Snacks':
+    case 'Pastries':
       return UtensilsCrossed;
-    case 'Fast Food':
+    case 'Breads':
       return Flame;
-    case 'Juices':
+    case 'Beverages':
       return Coffee;
-    case 'Stationery':
+    case 'Supplies':
       return BookOpen;
     default:
       return Utensils;
@@ -99,16 +99,16 @@ export default function CheckoutModal({
   // Helper to map category name to file path within source project public folder
   const getStaticQrPath = (cat: string) => {
   switch (cat) {
-    case "Snacks":
+    case "Pastries":
       return "/qrcodes/qrcode.jpeg";
 
-    case "Fast Food":
+    case "Breads":
       return "/qrcodes/qrcode.jpeg";
 
-    case "Juices":
+    case "Beverages":
       return "/qrcodes/qrcode.jpeg";
 
-    case "Stationery":
+    case "Supplies":
       return "/qrcodes/qrcode.jpeg";
 
     default:
@@ -272,7 +272,7 @@ export default function CheckoutModal({
                     <div className="flex items-center gap-2 mb-3.5">
                       <IconComponent className={`w-5 h-5 ${details.color}`} />
                       <span className={`text-sm font-black uppercase tracking-wider ${details.color}`}>
-                        {category === 'Juices' ? 'Fruit Juice & Shake' : category} Counter
+                        {category === 'Beverages' ? 'Drinks & Shake' : category} Counter
                       </span>
                     </div>
                     

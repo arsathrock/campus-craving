@@ -8,12 +8,12 @@ name: z.string().trim().min(1, "Name is required"),
 price: z.number().positive("Price must be greater than 0"),
 
 category: z.enum([
-    "Snacks",
-    "Fast Food",
-    "Juices",
-    "Stationery"
+    "Pastries",
+    "Breads",
+    "Beverages",
+    "Supplies"
 ], {
-    message : "Invaild category"
+    message : "Invalid category"
 }
 ), 
 

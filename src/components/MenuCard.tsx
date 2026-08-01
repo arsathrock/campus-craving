@@ -39,10 +39,10 @@ export default function MenuCard({
       <div className="relative aspect-[16/10] overflow-hidden bg-stone-900">
         {imgError ? (
           <div className="w-full h-full bg-gradient-to-br from-[#1C1C1E] to-[#121214] flex flex-col items-center justify-center p-3 text-center border-b border-white/5">
-            {item.category === 'Snacks' && <Utensils className="w-6 h-6 text-amber-500/80 mb-1" />}
-            {item.category === 'Fast Food' && <Flame className="w-6 h-6 text-orange-500/80 mb-1" />}
-            {item.category === 'Juices' && <Coffee className="w-6 h-6 text-rose-500/80 mb-1" />}
-            {item.category === 'Stationery' && <BookOpen className="w-6 h-6 text-sky-500/80 mb-1" />}
+            {item.category === 'Pastries' && <Utensils className="w-6 h-6 text-amber-500/80 mb-1" />}
+            {item.category === 'Breads' && <Flame className="w-6 h-6 text-orange-500/80 mb-1" />}
+            {item.category === 'Beverages' && <Coffee className="w-6 h-6 text-rose-500/80 mb-1" />}
+            {item.category === 'Supplies' && <BookOpen className="w-6 h-6 text-sky-500/80 mb-1" />}
             <span className="text-[9.5px] text-white/50 font-black tracking-wide leading-tight truncate w-full uppercase">{item.name}</span>
           </div>
         ) : (

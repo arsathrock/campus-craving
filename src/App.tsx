@@ -536,20 +536,20 @@ const handleVote = async (
                 <div>
                   <h3 className="text-xs font-black text-amber-400 uppercase tracking-widest font-sans mb-3 px-1 flex items-center gap-1.5">
                     <span className="w-1.5 h-3.5 bg-red-600 rounded-full inline-block" />
-                    <span>Canteen Categories</span>
+                    <span>Bakery Categories</span>
                   </h3>
                   <div className={`grid gap-3.5 ${
                     viewMode === 'phone' ? 'grid-cols-2' : 'grid-cols-2 sm:grid-cols-4'
                   }`}>
-                    {/* Snacks category */}
+                    {/* Pastries category */}
                     <button
-                      onClick={() => handleCategoryShortcut('Snacks')}
+                      onClick={() => handleCategoryShortcut('Pastries')}
                       className="relative h-28 rounded-2xl overflow-hidden border border-white/5 text-left hover:border-amber-400/40 transition-all cursor-pointer group shadow-xl"
                     >
                       {/* Background Image */}
                       <img
-                        src="\qrcodes\pexels-chutney-indian-584962565-17050759.jpg"
-                        alt="Snacks Category"
+                        src="\qrcodes\BUN-JAM.jpg"
+                        alt="Pastries Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
                       />
@@ -562,20 +562,20 @@ const handleVote = async (
                           <UtensilsCrossed className="w-3.5 h-3.5" />
                         </div>
                         <div>
-                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Snacks</h4>
+                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Pastries</h4>
                         </div>
                       </div>
                     </button>
 
-                    {/* Fast Food category */}
+                    {/* Breads category */}
                     <button
-                      onClick={() => handleCategoryShortcut('Fast Food')}
+                      onClick={() => handleCategoryShortcut('Breads')}
                       className="relative h-28 rounded-2xl overflow-hidden border border-white/5 text-left hover:border-amber-400/40 transition-all cursor-pointer group shadow-xl"
                     >
                       {/* Background Image */}
                       <img
-                        src="\qrcodes\Spicy-Food-Items-PNG-Image.png"
-                        alt="Fast Food Category"
+                        src="\qrcodes\Egg-puffs-08-640x640.jpg"
+                        alt="Breads Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
                       />
@@ -588,20 +588,20 @@ const handleVote = async (
                           <Flame className="w-3.5 h-3.5" />
                         </div>
                         <div>
-                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Fast Food</h4>
+                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Breads</h4>
                         </div>
                       </div>
                     </button>
 
-                    {/* Juices category */}
+                    {/* Beverages category */}
                     <button
-                      onClick={() => handleCategoryShortcut('Juices')}
+                      onClick={() => handleCategoryShortcut('Beverages')}
                       className="relative h-28 rounded-2xl overflow-hidden border border-white/5 text-left hover:border-amber-400/40 transition-all cursor-pointer group shadow-xl"
                     >
                       {/* Background Image */}
                       <img
-                        src="\qrcodes\l-intro-1681303146.jpg"
-                        alt="Juices Category"
+                        src="\qrcodes\mango.jpg"
+                        alt="Beverages Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
                       />
@@ -614,20 +614,20 @@ const handleVote = async (
                           <Coffee className="w-3.5 h-3.5" />
                         </div>
                         <div>
-                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Juices & Shakes</h4>
+                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Beverages</h4>
                         </div>
                       </div>
                     </button>
 
-                    {/* Stationery category */}
+                    {/* Supplies category */}
                     <button
-                      onClick={() => handleCategoryShortcut('Stationery')}
+                      onClick={() => handleCategoryShortcut('Supplies')}
                       className="relative h-28 rounded-2xl overflow-hidden border border-white/5 text-left hover:border-amber-400/40 transition-all cursor-pointer group shadow-xl"
                     >
                       {/* Background Image */}
                       <img
-                        src="\qrcodes\depositphotos_6794011-stock-photo-stationery-isolated-on-white.jpg"
-                        alt="Stationery Category"
+                        src="\qrcodes\scale.webp"
+                        alt="Supplies Category"
                         className="w-full h-full object-cover absolute inset-0 group-hover:scale-110 transition-transform duration-500"
                         referrerPolicy="no-referrer"
                       />
@@ -640,7 +640,7 @@ const handleVote = async (
                           <BookOpen className="w-3.5 h-3.5" />
                         </div>
                         <div>
-                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Stationery</h4>
+                          <h4 className="text-xs font-black uppercase tracking-wider text-white drop-shadow-md">Supplies</h4>
                         </div>
                       </div>
                     </button>
@@ -738,7 +738,7 @@ const handleVote = async (
                     >
                       All Categories
                     </button>
-                    {['Snacks', 'Fast Food', 'Juices', 'Stationery'].map((cat) => (
+                    {['Pastries', 'Breads', 'Beverages', 'Supplies'].map((cat) => (
                       <button
                         key={cat}
                         onClick={() => setSelectedCategory(cat)}
@@ -748,7 +748,7 @@ const handleVote = async (
                             : 'bg-[#1E1E1E] text-white/80 border-white/5 hover:bg-[#2A2A2A]'
                         }`}
                       >
-                        {cat === 'Juices' ? 'Juices & Milkshakes' : cat}
+                        {cat}
                       </button>
                     ))}
                   </div>

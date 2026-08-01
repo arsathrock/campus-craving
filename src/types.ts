@@ -7,7 +7,7 @@ export interface MenuItem {
   name: string;
   description: string;
   price: number;
-  category: 'Snacks' | 'Fast Food' | 'Juices' | 'Stationery';
+  category: 'Pastries' | 'Breads' | 'Beverages' | 'Supplies';
 
   image: string;
   rating: number;
