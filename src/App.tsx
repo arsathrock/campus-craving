@@ -525,7 +525,7 @@ const handleVote = async (
                   {/* Aesthetic food layout decoration background element */}
                   <div className="absolute ">
                     <img
-                      src="\qrcodes\BAKERY.png"
+                      src="\qrcodes\Baker.png"
                       className="w-full h-full object-cover rounded-2xl scale-110 "
                       referrerPolicy="no-referrer"
                     />
